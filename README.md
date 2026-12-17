@@ -35,7 +35,23 @@ Version 5 of the app on leafre.gg has this SHA-256 fingerprint:
 
 - In PowerShell: `Get-FileHash LeafreControllers.exe`
 - On VirusTotal: <https://www.virustotal.com/gui/file/1809ec76ad6646a0b5396d5cafa995d35c2f6ca4daf1acca732984614dec839c>
-  (or drop the downloaded file on <https://www.virustotal.com>).
+
+### What virus scanners say
+
+VirusTotal checked this exact file on 16 December 2026: 65 of its 69 virus scanners found nothing,
+including Avast, AVG, Avira, BitDefender, ClamAV and Dr.Web. 4 flagged it: AhnLab, CrowdStrike,
+SecureAge and Trapmine.
+
+Why those four: none of them named a known virus. Each result is a guess from what a new app could
+do. Two say so in their result: CrowdStrike is “60% sure”, and Trapmine gives a “low score”.
+AhnLab’s “Trojan/Win.Generic” only means it matched a broad pattern, and that is where VirusTotal’s
+“trojan” label comes from. SecureAge gives no name at all, only “Malicious”.
+
+What they react to: this app is new, has been downloaded by few people and isn’t signed (signing is
+a paid seal that names who made a program). It also does things that look risky out of context: it
+reads USB devices, listens for the Battle Square page on your own computer, can start with Windows
+if you tick it, and checks whether Steam is running. It needs each of those for its job, and the
+code shows all of it.
 
 ## Building your own copy
 
@@ -50,5 +66,6 @@ the one above, because the compiler writes the time of the build into the file.
 Made for leafre.gg. MapleStory is a game and trademark of NEXON; this app and the site are
 unofficial and not made or endorsed by NEXON.
 
-No licence has been picked for this code yet: you are welcome to read it, build it and run it to
-check it, but it isn't offered for other use. The pictures (`icon.ico`, `logo.png`) are the site's logo.
+This code is shared so you can read it, build it and run it to check it. It isn't under an
+open-source licence, so it isn't offered for other use. The pictures (`icon.ico`, `logo.png`) are the
+site's logo.
